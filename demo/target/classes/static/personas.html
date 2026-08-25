@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panadería - Gestión de Personas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Panadería - Personas</h1>
+
+        <form id="personaForm">
+            <h2 id="formTitle">Nueva Persona</h2>
+
+            <div class="form-row">
+                <label>Tipo Documento (código)</label>
+                <input type="text" id="tipoDoc" maxlength="3" required>
+            </div>
+
+            <div class="form-row">
+                <label>ID Persona</label>
+                <input type="number" id="idPersona" required>
+            </div>
+
+            <div class="form-row">
+                <label>Primer Nombre</label>
+                <input type="text" id="pNombre" required>
+            </div>
+
+            <div class="form-row">
+                <label>Segundo Nombre</label>
+                <input type="text" id="sNombre">
+            </div>
+
+            <div class="form-row">
+                <label>Primer Apellido</label>
+                <input type="text" id="pApellido" required>
+            </div>
+
+            <div class="form-row">
+                <label>Segundo Apellido</label>
+                <input type="text" id="sApellido">
+            </div>
+
+            <div class="form-row">
+                <label>Dirección</label>
+                <input type="text" id="direccion" required>
+            </div>
+
+            <div class="form-row">
+                <label>Teléfono</label>
+                <input type="number" id="telefono">
+            </div>
+
+            <div class="form-row">
+                <label>Celular</label>
+                <input type="number" id="celular">
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="btnGuardar">Guardar</button>
+                <button type="button" id="btnCancelar" style="display:none;">Cancelar edición</button>
+            </div>
+        </form>
+
+        <h2>Lista de Personas</h2>
+        <table id="tablaPersonas">
+            <thead>
+                <tr>
+                    <th>Tipo Doc</th>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Dirección</th>
+                    <th>Teléfono</th>
+                    <th>Celular</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoTabla"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
